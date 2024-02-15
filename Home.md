@@ -61,13 +61,13 @@ Right now, up to 10 bidders can be selected each rotation, but this number is a 
 
 (# Kappa Sigma Mu (KÎ£M): The Kusama Fratority
 
-#### Or, _Kusama Human Blockchain Project_
+Or, _Kusama Human Blockchain Project_
 
-## Preamble
+**Preamble**
 
 Kappa Sigma Mu is a membership club using the the Substrate _Society_ pallet. Society pallet defines most of the process behind becoming a member, however it leaves undefined the specific qualities by which members should be judging member-candidates and challenged-members. This is what is refered to by the `rules` that are passed into the `found` transaction.
 
-## `rules`: Convention of Approval of Membership
+**`rules`: Convention of Approval of Membership**
 
 New candidate members shall be judged on their ability to provide *Proof-of-Ink* to existing members, where the *Ink* shall be a **permanent tattoo** including at least two elements:
 
@@ -86,11 +86,11 @@ In proving each of these, we recommend:
 
 The identity of the member need *not* be discernable nor the specific part of the body on which it is placed.
 
-### Founder
+**Founder**
 
 Exactly as per the standard convention, but there is no need for the second, "identifier of the parent member" since there is no parent member to identify.
 
-### Existing Members (Challenges)
+**Existing Members (Challenges)**
 
 Evidence of the continued existence of the tattoo should be provided; high-resolution photographic evidence in good light from a variety of angles and with proof that it was taken after the challenge as announced, such as a recent kusama block hash in frame.
 
@@ -124,24 +124,24 @@ Once the next rotation period begins, the bidders who made it to the next phase 
 
 The voting period and challenge period run in parallel and both last 1 week (in current parameters). The claim period, however, happens inside the voting period.
 
-#### Voting Period
+**Voting Period**
 **Purpose**: Voting periods are specifically designed for the assessment and selection of candidates who wish to become members of the Society.
 **Candidate Evaluation**: During this period, existing members vote on the candidates.
 **Voting Mechanism**: Members may vote on any candidate at any time, and a 'clear result' for a candidate is determined when the votes for approval or rejection are twice as many as the votes for the alternative.
 **Outcome**: Depending on the voting results, a candidate can be approved as a member, or their candidacy can be rejected.
 **Role of the Candidate Skeptic**: The Candidate Skeptic, selected randomly from the members, plays a crucial role during this period. They are accountable for their voting actions and can be penalized for invalid or missing votes.
 
-#### Claim Period
+**Claim Period**
 **Purpose**: Claim periods are specifically designed for Candidates to claim their membership after achieving a clear approval.
 **Outcome**: A Candidate with clear approval claims their membership and becomes a Member (Cyborg).
 
-#### Challenge Period
+**Challenge Period**
 **Purpose**: Challenge periods focus on the continuous assessment of a current members. In every new Challenge Period a member becomes the Defender and needs to defender their membership.
 **Defender Selection**: A member is chosen to be the Defender, who must then provide evidence of their continued eligibility and contribution to the Society. The Defender can be randomly selected or the a Defender Skeptic who failed to vote in the previous rotation.
 **Voting on Defender**: Other members vote on the Defender's evidence. This can result in the Defender either maintaining their membership or being removed from the Society.
 **Role of the Defender Skeptic**: A Defender Skeptic is selected for each period. They are responsible for reviewing the Defender's case and voting accordingly. Like in the voting period, the Defender Skeptic faces consequences for not voting or voting against a clear majority, and becomes the Defender in the next round.
 
-#### Key Differences
+**Key Differences**
 **Focus**: Voting periods are centered around candidates, while claim periods are centered around approved candidates becoming members. Lastly, challenge periods are about evaluating the ongoing membership of current members.
 **Outcomes**: The outcome of a voting period is the acceptance or rejection of new members. For challenge periods, the outcome affects the ongoing membership status of existing members.
 </details>
