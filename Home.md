@@ -2,6 +2,13 @@
 
 ![image](https://github.com/KappaSigmaMu/kappasigmamu.github.io/assets/6154932/95cc811f-15ab-40ff-ad0d-75d6ed8a0207)
 
+- [Introduction](#introduction)
+- [Deeper Meaning](#deeper-meaning)
+- [Roles](#roles)
+- [How to Join](#how-to-join)
+- [Proof-of-Ink Rules](#proof-of-ink-rules)
+- [FAQ](#faq)
+
 # Introduction
 
 In technical terms, Kappa Sigma Mu is a collective created using the [society pallet](https://github.com/paritytech/substrate/tree/master/frame/society) on Substrate, which in principle, is defined as an economic game incentivizing users to participate and maintain membership through rewards paid by the collective treasury. But in actuality, the Society is more than just that: It aims to make the Kusama network and its functionalities known to non-technical users, raise awareness of new forms of organization and identify the link between the onchain and offchain worlds.
@@ -10,7 +17,8 @@ The Kappa Sigma Mu Society has specific conditions for users to join as members:
 
 The Society was founded by an anonymous single member who automatically became the original Founder. The members support this anonymity as the Founder shows commitment to the society by voting on new candidates (and many feel that it makes this game more interesting).
 
-# Background
+# Deeper Meaning
+
 What's behind the economic game? The Society's goal is to identify the link between the onchain and offchain worlds. These two universes often join forces in an eternal alliance between human and machine, and the Society is the tangible representation of this union: we use the machine to create our bodies, and they end up defining part of who we are.
 
 Explore more: https://www.youtube.com/embed/n6wnhLqJqVE
@@ -41,7 +49,7 @@ Currently, participants in the Society can be a:
 - **Ranked Member**: A ranked member is a member who ranked up by either giving up on their payout or waiting for their payout maturity.
 - **Founder**: An anonymous single member who founded the Society and has the ability to change parameters, resolve votes without clear results, and judge if a suspender member can be reinstituted as a member.
 
-# Bidding process
+# How to Join
 
 A new rotation happens every week. In every rotation users are can bid the amount they think it is worth to become part of the collective.
 
@@ -88,24 +96,31 @@ Evidence of the continued existence of the tattoo should be provided; high-resol
 
 # FAQ
 
-### Where is the fun?
+<details>
+<summary><b>Where is the fun?</b></summary>
 Bidders can "outbid" each other, meaning that if one bidder decides to try to bid for the total amount of the pot, others can submit smaller bids and eventually push the first bidder out of the game after the rotation period is over. All candidates get a portion of the pot after they are elected as members: this amount equals their bid.
 
 E.g. There is 100 KSM in the pot. Person A bids 100, but then person B bids 40 and person C bids 55. Since both person B and C's bids add up to less than the pot, both their bids would be accepted and person A's wouldn't.
+</details>
 
-### Where do I submit my PoI?
+<details>
+<summary><b>Where do I submit my PoI (Proof-of-Ink)?</b></summary>
 Members expect candidates to submit POI on the [Society's Element channel](https://matrix.to/#/!BUmiAAnAYSRGarqwOt:matrix.parity.io?via=matrix.parity.io&via=matrix.org&via=web3.foundation). The proof should contain compelling evidence that the tattoo exists on the body, it is larger than 2.54cm, and is permanent. In order to validate each of these requirements, we recommend high-quality well-lit photographs, a video of it being done where the equipment is visible, or have a current Society member present as a witness. If you wish to have a Society member present as a witness, please provide the Society members prior with the date, time, location of the in the Kappa Sigma Mu Element channel. The identity of the candidate or the specific part of the body on which it is placed does not need to be disclosed.
 
 Once you have submitted your PoI, at the end of the rotation period, all current memebers will vote to accept or reject your candidacy. The system will then randomly select yes or no based on the votes by existing members. A random set of existing members are also chosen as skeptics: they are expected to vote on the current candidate. If they do not vote, their skeptic status is treated as a rejection vote, the member is deemed "lazy" and is given a strike per missing vote (if they accumulate ten strikes, they are suspended).
 
 After the candidate becomes a member, they are expected to monitor the channels closely, vote on each rotation period and help fellow candidates migrate through the process.
+</details>
 
-### Who funds the Society pot?
+<details>
+<summary><b>Who funds the Society pot?</b></summary>
 At present, the pot is being funded by a 0.2% burn of Kusama Treasury each spend period (current spend period is 6 days). Additionally, in the near future, a new funding mechanism will be set in place following a recent treasury proposal (see below for more details).
 
 Once the next rotation period begins, the bidders who made it to the next phase become candidates. Both periods last for three days and eight hours. In practice, this means candidates have roughly three days to submit Proof-of-Ink, following the convention of membership approval.
+</details>
 
-### What's the difference between voting period, claim period and challenge period?
+<details>
+<summary><b>What's the difference between voting period, claim period and challenge period?</b></summary>
 
 The voting period and challenge period run in parallel and both last 1 week (in current parameters). The claim period, however, happens inside the voting period.
 
@@ -129,3 +144,4 @@ The voting period and challenge period run in parallel and both last 1 week (in 
 #### Key Differences
 **Focus**: Voting periods are centered around candidates, while claim periods are centered around approved candidates becoming members. Lastly, challenge periods are about evaluating the ongoing membership of current members.
 **Outcomes**: The outcome of a voting period is the acceptance or rejection of new members. For challenge periods, the outcome affects the ongoing membership status of existing members.
+</details>
