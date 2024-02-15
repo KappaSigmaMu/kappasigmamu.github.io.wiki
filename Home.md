@@ -1,0 +1,1 @@
+Welcome to the Kappa Sigma Mu (Kusama Society) wiki!
