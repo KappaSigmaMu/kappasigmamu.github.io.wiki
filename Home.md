@@ -57,6 +57,10 @@ The bidder can request however much is in the pot at the time of their bid. If v
 
 Right now, up to 10 bidders can be selected each rotation, but this number is a parameter that can be changed by the Founder. Once bidders pass the bid phase and are approved as candidates, they should execute and provide **PoI (Proof-of-Ink)**.
 
+Once you have submitted your PoI, at the end of the rotation period, all current members will vote to accept or reject your candidacy. A random member is also chosen as Candidate Skeptic: they are expected to vote on the current candidate. If they do not vote, each candidate can punish them and give them a strike (if they accumulate ten strikes, they are suspended).
+
+After the candidate becomes a member, they are expected to monitor the channels closely, vote on each rotation period and help fellow candidates migrate through the process.
+
 # Proof-of-Ink Rules
 
 (# Kappa Sigma Mu (KÎ£M): The Kusama Fratority
@@ -99,30 +103,32 @@ Evidence of the continued existence of the tattoo should be provided; high-resol
 <details>
 <summary><b>Where is the fun?</b></summary>
 Bidders can "outbid" each other, meaning that if one bidder decides to try to bid for the total amount of the pot, others can submit smaller bids and eventually push the first bidder out of the game after the rotation period is over. All candidates get a portion of the pot after they are elected as members: this amount equals their bid.
+</details>
 
-E.g. There is 100 KSM in the pot. Person A bids 100, but then person B bids 40 and person C bids 55. Since both person B and C's bids add up to less than the pot, both their bids would be accepted and person A's wouldn't.
+<details>
+<summary><b>How bids are selected?</b></summary>
+Let's say there is 100 KSM in the pot. Person A bids 100, but then person B bids 40 and person C bids 55. Since both person B and C's bids add up to less than the pot, both their bids would be accepted and person A's wouldn't.
+</details>
+
+<details>
+<summary><b>What's PoI (Proof-of-Ink)?</b></summary>
+Proof-of-Ink is the process of getting tatooed according to the Society Rules and presenting proof to the members. The proof should contain compelling evidence that the tattoo exists on the body, it is larger than 2.54cm, and is permanent. In order to validate each of these requirements, we recommend high-quality well-lit photographs, a video of it being done where the equipment is visible, or have a current Society member present as a witness. If you wish to have a Society member present as a witness, please provide the Society members prior with the date, time, location of the in the Kappa Sigma Mu Element channel. The identity of the candidate or the specific part of the body on which it is placed does not need to be disclosed. (See Rules for more details)
 </details>
 
 <details>
 <summary><b>Where do I submit my PoI (Proof-of-Ink)?</b></summary>
-Members expect candidates to submit POI on the [Society's Element channel](https://matrix.to/#/!BUmiAAnAYSRGarqwOt:matrix.parity.io?via=matrix.parity.io&via=matrix.org&via=web3.foundation). The proof should contain compelling evidence that the tattoo exists on the body, it is larger than 2.54cm, and is permanent. In order to validate each of these requirements, we recommend high-quality well-lit photographs, a video of it being done where the equipment is visible, or have a current Society member present as a witness. If you wish to have a Society member present as a witness, please provide the Society members prior with the date, time, location of the in the Kappa Sigma Mu Element channel. The identity of the candidate or the specific part of the body on which it is placed does not need to be disclosed.
-
-Once you have submitted your PoI, at the end of the rotation period, all current memebers will vote to accept or reject your candidacy. The system will then randomly select yes or no based on the votes by existing members. A random set of existing members are also chosen as skeptics: they are expected to vote on the current candidate. If they do not vote, their skeptic status is treated as a rejection vote, the member is deemed "lazy" and is given a strike per missing vote (if they accumulate ten strikes, they are suspended).
-
-After the candidate becomes a member, they are expected to monitor the channels closely, vote on each rotation period and help fellow candidates migrate through the process.
+Members expect candidates to submit PoI on the Society's Element channel (see Links below).
 </details>
 
 <details>
-<summary><b>Who funds the Society pot?</b></summary>
-At present, the pot is being funded by a 0.2% burn of Kusama Treasury each spend period (current spend period is 6 days). Additionally, in the near future, a new funding mechanism will be set in place following a recent treasury proposal (see below for more details).
-
-Once the next rotation period begins, the bidders who made it to the next phase become candidates. Both periods last for three days and eight hours. In practice, this means candidates have roughly three days to submit Proof-of-Ink, following the convention of membership approval.
+<summary><b>Who funds the Society?</b></summary>
+At present, the pot is being funded by a 0.2% burn of Kusama Treasury each spend period (current spend period is 6 days).
 </details>
 
 <details>
 <summary><b>What's the difference between voting period, claim period and challenge period?</b></summary>
 
-The voting period and challenge period run in parallel and both last 1 week (in current parameters). The claim period, however, happens inside the voting period.
+All periods happen inside a rotation period that lasts 1 week (in current parameters). This means that the voting period and challenge period run in parallel and both last 1 week (in current parameters). The claim period, however, happens inside the voting period.
 
 **Voting Period**
 **Purpose**: Voting periods are specifically designed for the assessment and selection of candidates who wish to become members of the Society.
@@ -145,3 +151,7 @@ The voting period and challenge period run in parallel and both last 1 week (in 
 **Focus**: Voting periods are centered around candidates, while claim periods are centered around approved candidates becoming members. Lastly, challenge periods are about evaluating the ongoing membership of current members.
 **Outcomes**: The outcome of a voting period is the acceptance or rejection of new members. For challenge periods, the outcome affects the ongoing membership status of existing members.
 </details>
+
+# Links
+[Website](https://ksmsociety.io)
+[Society's Element channel](https://matrix.to/#/!BUmiAAnAYSRGarqwOt:matrix.parity.io?via=matrix.parity.io&via=matrix.org&via=web3.foundation)
