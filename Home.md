@@ -1,4 +1,5 @@
-# Welcome to the Kappa Sigma Mu (Kusama Society) wiki!
+# Cyborg Guide
+(or how to join Kappa Sigma Mu - The Kusama Society)
 
 ![image](https://github.com/KappaSigmaMu/kappasigmamu.github.io/assets/6154932/95cc811f-15ab-40ff-ad0d-75d6ed8a0207)
 
