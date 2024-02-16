@@ -159,5 +159,5 @@ All periods happen inside a rotation period that lasts 1 week (in current parame
 </details>
 
 # Links
-[Website](https://ksmsociety.io)
-[Society's Element channel](https://matrix.to/#/!BUmiAAnAYSRGarqwOt:matrix.parity.io?via=matrix.parity.io&via=matrix.org&via=web3.foundation)
+- [Website](https://ksmsociety.io)
+- [Society's Element channel](https://matrix.to/#/!BUmiAAnAYSRGarqwOt:matrix.parity.io?via=matrix.parity.io&via=matrix.org&via=web3.foundation)
