@@ -101,17 +101,22 @@ Evidence of the continued existence of the tattoo should be provided; high-resol
 # FAQ
 
 <details>
+<summary><b>How can I join?</b></summary>
+Read the How to Join section of this Wiki, and visit the Website (see Links below) to submit your bid.
+</details>
+
+<details>
 <summary><b>Where is the fun?</b></summary>
-Bidders can "outbid" each other, meaning that if one bidder decides to try to bid for the total amount of the pot, others can submit smaller bids and eventually push the first bidder out of the game after the rotation period is over. All candidates get a portion of the pot after they are elected as members: this amount equals their bid.
+Bidders can "outbid" each other, meaning that if one bidder decides to try to bid for the total amount of the pot, others can submit smaller bids and eventually push the first bidder out of the game right before the rotation period is over, this is called "bid sniping".
 </details>
 
 <details>
 <summary><b>How bids are selected?</b></summary>
-Let's say there is 100 KSM in the pot. Person A bids 100, but then person B bids 40 and person C bids 55. Since both person B and C's bids add up to less than the pot, both their bids would be accepted and person A's wouldn't.
+All candidates get a portion of the pot after they are elected as members: this amount equals their bid. Let's say there is 100 KSM in the pot. Person A bids 100, but then person B bids 40 and person C bids 55. Since both person B and C's bids add up to less than the pot, both their bids would be accepted and person A's wouldn't. After the rotation period ends, bids B and C turn into candidates and need to present PoI (Proof-of-Ink).
 </details>
 
 <details>
-<summary><b>What's PoI (Proof-of-Ink)?</b></summary>
+<summary><b>What PoI (Proof-of-Ink) means?</b></summary>
 Proof-of-Ink is the process of getting tatooed according to the Society Rules and presenting proof to the members. The proof should contain compelling evidence that the tattoo exists on the body, it is larger than 2.54cm, and is permanent. In order to validate each of these requirements, we recommend high-quality well-lit photographs, a video of it being done where the equipment is visible, or have a current Society member present as a witness. If you wish to have a Society member present as a witness, please provide the Society members prior with the date, time, location of the in the Kappa Sigma Mu Element channel. The identity of the candidate or the specific part of the body on which it is placed does not need to be disclosed. (See Rules for more details)
 </details>
 
@@ -121,8 +126,8 @@ Members expect candidates to submit PoI on the Society's Element channel (see Li
 </details>
 
 <details>
-<summary><b>Who funds the Society?</b></summary>
-At present, the pot is being funded by a 0.2% burn of Kusama Treasury each spend period (current spend period is 6 days).
+<summary><b>Who funds the Society, and what's the difference between the Society Treasury and the Society Pot?</b></summary>
+At present, the Society Treasury is being funded by a 0.2% burn of Kusama Treasury each spend period (current spend period is 6 days). Meanwhile, at the beginning of every rotation, a constant amount of KSM is sent from the Society Treasury to the Society Pot. This constant amount is defined by runtime upgrades and the current amount is 16.666 KSM per week. The Society Pot works as a limiter of how many bids are accepted every rotation.
 </details>
 
 <details>
