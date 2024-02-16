@@ -64,16 +64,6 @@ After the candidate becomes a member, they are expected to monitor the channels 
 
 # Proof-of-Ink Rules
 
-(# Kappa Sigma Mu (KÎ£M): The Kusama Fratority
-
-Or, _Kusama Human Blockchain Project_
-
-**Preamble**
-
-Kappa Sigma Mu is a membership club using the the Substrate _Society_ pallet. Society pallet defines most of the process behind becoming a member, however it leaves undefined the specific qualities by which members should be judging member-candidates and challenged-members. This is what is refered to by the `rules` that are passed into the `found` transaction.
-
-**`rules`: Convention of Approval of Membership**
-
 New candidate members shall be judged on their ability to provide *Proof-of-Ink* to existing members, where the *Ink* shall be a **permanent tattoo** including at least two elements:
 
 1. **An identifier of the Kusama network.** One or more of: the Kusama network's canary symbol; the typography; the full logo; or the Kusama genesis hash. Designs may be filled and in outline. The hash must be rendered in full as a barcode, binary or in hex. An artistic derivative of one or more of these is also acceptable, but may not deviate from the style, design or content sufficently that it be no longer obviously identifiable as Kusama.
@@ -90,14 +80,6 @@ In proving each of these, we recommend:
 - live witnessing by other members is best, together with pre-publication of the location and time that the tattooing takes place to allow other members to gather and witness.
 
 The identity of the member need *not* be discernable nor the specific part of the body on which it is placed.
-
-**Founder**
-
-Exactly as per the standard convention, but there is no need for the second, "identifier of the parent member" since there is no parent member to identify.
-
-**Existing Members (Challenges)**
-
-Evidence of the continued existence of the tattoo should be provided; high-resolution photographic evidence in good light from a variety of angles and with proof that it was taken after the challenge as announced, such as a recent kusama block hash in frame.
 
 # FAQ
 
@@ -124,6 +106,11 @@ Proof-of-Ink is the process of getting tatooed according to the Society Rules an
 <details>
 <summary><b>Where do I submit my PoI (Proof-of-Ink)?</b></summary>
 Members expect candidates to submit PoI on the Society's Element channel (see Links below).
+</details>
+
+<details>
+<summary><b>How long I need to wait before receiving my payout?</b></summary>
+Your payout is unlocked and can be moved to your account after it reaches maturity. The maturity is calculated using this formula: "y = (100 - 50000) / (x + 500)", where "x" is the current number of members, and "y" is the percentage out of the maximum maturity period (currently 36 months). For example, if you're the 200th member to join the society, "x" is 200 and "y" results in "28.57". This means you'll have to wait 28.57% of 36 months, or roughly 313 days. You can find a link to the equation in the Links section to help you with your calculation.
 </details>
 
 <details>
@@ -161,3 +148,8 @@ All periods happen inside a rotation period that lasts 1 week (in current parame
 # Links
 - [Website](https://ksmsociety.io)
 - [Society's Element channel](https://matrix.to/#/!BUmiAAnAYSRGarqwOt:matrix.parity.io?via=matrix.parity.io&via=matrix.org&via=web3.foundation)
+- [Motion 186](https://kusama.polkassembly.io/motion/186)
+- [The Third Generation](https://www.youtube.com/watch?v=zkopOJQvmFk)
+- [Brand Book (on Google Drive)](https://drive.google.com/drive/u/1/folders/1ReG63yRvPgIRRyryDTbrACHELcZoMkA3)
+- [Brand Book (on IPFS)](https://cloudflare-ipfs.com/ipfs/QmTvCsRfGXhPN4kqu19hhYV2zR7dCB1RFR6D7JUaxRpkxF#x-ipfs-companion-no-redirect)
+- [Payout Maturity Calculator](https://www.desmos.com/calculator/2siqdid5jy)
