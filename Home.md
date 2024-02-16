@@ -1,8 +1,3 @@
-# Cyborg Guide
-(or how to join Kappa Sigma Mu - The Kusama Society)
-
-![image](https://github.com/KappaSigmaMu/kappasigmamu.github.io/assets/6154932/95cc811f-15ab-40ff-ad0d-75d6ed8a0207)
-
 - [Introduction](#introduction)
 - [Deeper Meaning](#deeper-meaning)
 - [Roles](#roles)
@@ -32,9 +27,6 @@ Explore more: https://www.youtube.com/embed/n6wnhLqJqVE
 
 The Society aims to gather Kusama aficionados and experiment with new ways of organization while playing with individual and collective identity sets. The use of an identifier representing the parent member on each member's PoI combined with the immutable hash of Kusama creates a human chain in which each member represents a block.
 
-> ![image](https://github.com/KappaSigmaMu/kappasigmamu.github.io/assets/6154932/bed1c724-8e20-4fec-8b09-91604e9a658b)
-> _Donna Haraway as portrayed by Existential Comics. Fragment from "[Dungeons & Dragons & Philosophers VIII, The Sci-Fi debate](https://existentialcomics.com/comic/305)"_
-
 # Roles
 
 Currently, participants in the Society can be a:
@@ -54,7 +46,7 @@ Currently, participants in the Society can be a:
 
 A new rotation happens every week. In every rotation users are can bid the amount they think it is worth to become part of the collective.
 
-The bidder can request however much is in the pot at the time of their bid. If voted in, the candidate will receive their bid reward as a future payout, after a [lock-up time](https://wiki.polkadot.network/docs/en/maintain-guides-society-kusama#lock-up-time). Every rotation, a certain amount of bidders can pass to the candidacy phase at a single time, as long as the total sum of all their bids equals or is smaller than the total KSM in the Society pot (See [Where is the fun?](#where-is-the-fun) for more information).
+The bidder can request however much is in the pot at the time of their bid. If voted in, the candidate will receive their bid reward as a future payout, after a [lock-up time](#faq). Every rotation, a certain amount of bidders can pass to the candidacy phase at a single time, as long as the total sum of all their bids equals or is smaller than the total KSM in the Society pot (See [Where is the fun?](#where-is-the-fun) for more information).
 
 Right now, up to 10 bidders can be selected each rotation, but this number is a parameter that can be changed by the Founder. Once bidders pass the bid phase and are approved as candidates, they should execute and provide **PoI (Proof-of-Ink)**.
 
@@ -83,6 +75,7 @@ The identity of the member need *not* be discernable nor the specific part of th
 
 # FAQ
 
+<p>
 <details>
 <summary><b>How can I join?</b></summary>
 Read the How to Join section of this Wiki, and visit the Website (see Links below) to submit your bid.
@@ -100,7 +93,7 @@ All candidates get a portion of the pot after they are elected as members: this 
 
 <details>
 <summary><b>What PoI (Proof-of-Ink) means?</b></summary>
-Proof-of-Ink is the process of getting tatooed according to the Society Rules and presenting proof to the members. The proof should contain compelling evidence that the tattoo exists on the body, it is larger than 2.54cm, and is permanent. In order to validate each of these requirements, we recommend high-quality well-lit photographs, a video of it being done where the equipment is visible, or have a current Society member present as a witness. If you wish to have a Society member present as a witness, please provide the Society members prior with the date, time, location of the in the Kappa Sigma Mu Element channel. The identity of the candidate or the specific part of the body on which it is placed does not need to be disclosed. (See Rules for more details)
+Proof-of-Ink is the process of getting tatooed according to the Society Rules and presenting proof to the members. The proof should contain compelling evidence that the tattoo exists on the body, it is larger than 2.54cm, and is permanent. In order to validate each of these requirements, we recommend high-quality well-lit photographs, a video of it being done where the equipment is visible, or have a current Society member present as a witness. If you wish to have a Society member present as a witness, please provide the Society members prior with the date, time, location of the in the Kappa Sigma Mu Element channel. The identity of the candidate or the specific part of the body on which it is placed does not need to be disclosed (see Rules for more details).
 </details>
 
 <details>
@@ -109,8 +102,8 @@ Members expect candidates to submit PoI on the Society's Element channel (see Li
 </details>
 
 <details>
-<summary><b>How long I need to wait before receiving my payout?</b></summary>
-Your payout is unlocked and can be moved to your account after it reaches maturity. The maturity is calculated using this formula: "y = (100 - 50000) / (x + 500)", where "x" is the current number of members, and "y" is the percentage out of the maximum maturity period (currently 36 months). For example, if you're the 200th member to join the society, "x" is 200 and "y" results in "28.57". This means you'll have to wait 28.57% of 36 months, or roughly 313 days. You can find a link to the equation in the Links section to help you with your calculation.
+<summary><b>How long I need to wait (lock-up time) before receiving my payout?</b></summary>
+Your payout is unlocked and can be moved to your account after the lock-up time elapses. The lock-up time is calculated using this formula: "y = (100 - 50000) / (x + 500)", where "x" is the current number of members, and "y" is the percentage out of the maximum lock-up time (currently 36 months). For example, if you're the 200th member to join the society, "x" is 200 and "y" results in "28.57". This means you'll have to wait 28.57% of 36 months, or roughly 313 days. You can find a link to the equation in the Links section to help you with your calculation.
 </details>
 
 <details>
@@ -123,27 +116,28 @@ At present, the Society Treasury is being funded by a 0.2% burn of Kusama Treasu
 
 All periods happen inside a rotation period that lasts 1 week (in current parameters). This means that the voting period and challenge period run in parallel and both last 1 week (in current parameters). The claim period, however, happens inside the voting period.
 
-**Voting Period**
+**Voting Period**\
 **Purpose**: Voting periods are specifically designed for the assessment and selection of candidates who wish to become members of the Society.
 **Candidate Evaluation**: During this period, existing members vote on the candidates.
 **Voting Mechanism**: Members may vote on any candidate at any time, and a 'clear result' for a candidate is determined when the votes for approval or rejection are twice as many as the votes for the alternative.
 **Outcome**: Depending on the voting results, a candidate can be approved as a member, or their candidacy can be rejected.
 **Role of the Candidate Skeptic**: The Candidate Skeptic, selected randomly from the members, plays a crucial role during this period. They are accountable for their voting actions and can be penalized for invalid or missing votes.
 
-**Claim Period**
+**Claim Period**\
 **Purpose**: Claim periods are specifically designed for Candidates to claim their membership after achieving a clear approval.
 **Outcome**: A Candidate with clear approval claims their membership and becomes a Member (Cyborg).
 
-**Challenge Period**
+**Challenge Period**\
 **Purpose**: Challenge periods focus on the continuous assessment of a current members. In every new Challenge Period a member becomes the Defender and needs to defender their membership.
 **Defender Selection**: A member is chosen to be the Defender, who must then provide evidence of their continued eligibility and contribution to the Society. The Defender can be randomly selected or the a Defender Skeptic who failed to vote in the previous rotation.
 **Voting on Defender**: Other members vote on the Defender's evidence. This can result in the Defender either maintaining their membership or being removed from the Society.
 **Role of the Defender Skeptic**: A Defender Skeptic is selected for each period. They are responsible for reviewing the Defender's case and voting accordingly. Like in the voting period, the Defender Skeptic faces consequences for not voting or voting against a clear majority, and becomes the Defender in the next round.
 
-**Key Differences**
+**Key Differences**\
 **Focus**: Voting periods are centered around candidates, while claim periods are centered around approved candidates becoming members. Lastly, challenge periods are about evaluating the ongoing membership of current members.
 **Outcomes**: The outcome of a voting period is the acceptance or rejection of new members. For challenge periods, the outcome affects the ongoing membership status of existing members.
 </details>
+</p>
 
 # Links
 - [Website](https://ksmsociety.io)
@@ -152,4 +146,4 @@ All periods happen inside a rotation period that lasts 1 week (in current parame
 - [The Third Generation](https://www.youtube.com/watch?v=zkopOJQvmFk)
 - [Brand Book (on Google Drive)](https://drive.google.com/drive/u/1/folders/1ReG63yRvPgIRRyryDTbrACHELcZoMkA3)
 - [Brand Book (on IPFS)](https://cloudflare-ipfs.com/ipfs/QmTvCsRfGXhPN4kqu19hhYV2zR7dCB1RFR6D7JUaxRpkxF#x-ipfs-companion-no-redirect)
-- [Payout Maturity Calculator](https://www.desmos.com/calculator/2siqdid5jy)
+- [Lock-up Time Calculator](https://www.desmos.com/calculator/2siqdid5jy)
