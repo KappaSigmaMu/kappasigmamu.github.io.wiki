@@ -142,6 +142,7 @@ All periods happen inside a rotation period that lasts 1 week (in current parame
 # Links
 - [Website](https://ksmsociety.io)
 - [Society's Element channel](https://matrix.to/#/!BUmiAAnAYSRGarqwOt:matrix.parity.io?via=matrix.parity.io&via=matrix.org&via=web3.foundation)
+- [PolkaVerse space](https://polkaverse.com/@kappasigmamu)
 - [Motion 186](https://kusama.polkassembly.io/motion/186)
 - [The Third Generation](https://www.youtube.com/watch?v=zkopOJQvmFk)
 - [Brand Book (on Google Drive)](https://drive.google.com/drive/u/1/folders/1ReG63yRvPgIRRyryDTbrACHELcZoMkA3)
